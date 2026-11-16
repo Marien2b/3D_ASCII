@@ -11,6 +11,8 @@
 
 #include "matrix.hpp"
 
+//pour compiler: g++ -std=c++17 Tore_param.cpp matrix.cpp -o Tore_param
+
 using namespace std;
 
 struct Camera {
